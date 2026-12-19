@@ -1,0 +1,4 @@
+Artist Statement
+Ronen Battis, Intro to Computation, Week 7
+
+I set out to make an HTML and JS interface for playing offline music on my Mac. I took inspiration from the aesthetic of late nineties and early 2000s computation aesthetics. Specifically, Apple's iMac and the aesthetic known as Frutiger Aero. I also took inspiration from an early iPod that I used to listen to music on when I was a few years old. That same music was saved to my mother's computer running Mac OS X Snow Leopard, and I rescued it from that Mac onto my last one, and now this one. I also took inspiration from the OS interface designs of these devices. To me this aesthetic is nostalgic and reminds me of my early childhood. I designed the site to be laid out like an old Mac desktop, so that navigating the site feels a bit like using that computer again, with the same music.

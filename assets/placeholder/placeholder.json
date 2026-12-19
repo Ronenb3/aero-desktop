@@ -1,0 +1,250 @@
+{
+ "note": "TEMPORARY placeholders; replaced by assets/picked/picks.json when it exists",
+ "items": [
+  {
+   "file": "assets/placeholder/fish/goldfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Goldfish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407070",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/sunfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Sunfish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407104",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/snapper.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Red Snapper, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407090",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/porgy.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Porgy, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407081",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/blackfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Blackfish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407058",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/mackerel.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Mackerel, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407075",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/moonfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Moonfish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407076",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/flyingfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Flying Fish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407069",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/shad.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Shad, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407097",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/whitefish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Whitefish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407116",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/codfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Codfish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407065",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/perch.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Perch, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407079",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/seabass.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Sea Bass, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407095",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/pampano.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Pampano, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407078",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/weakfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Weakfish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407113",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/salmon.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Salmon, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407092",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/catfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Catfish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407062",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/eel.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Eel, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407067",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/fish/toadfish.webp",
+   "role": "fish",
+   "facing": "right",
+   "title": "Toadfish, from the Fish from American Waters series (N8) for Allen & Ginter Cigarettes Brands",
+   "source": "https://www.metmuseum.org/art/collection/search/407107",
+   "licence": "CC0 1.0",
+   "credit": "Allen & Ginter - The Metropolitan Museum of Art, The Jefferson R. Burdick Collection, Gift of Jefferson R. Burdick"
+  },
+  {
+   "file": "assets/placeholder/objects/nautilus_cup.webp",
+   "role": "cutout",
+   "name": "nautilus_cup",
+   "title": "Nautilus Cup",
+   "artist": "Cornelis Jansz van der Burch (Dutch, active in Delft, d. 1615)",
+   "source": "https://openaccess-api.clevelandart.org/api/artworks/666994",
+   "licence": "CC0 1.0",
+   "credit": "Cleveland Museum of Art"
+  },
+  {
+   "file": "assets/placeholder/objects/shell_pendant.webp",
+   "role": "cutout",
+   "name": "shell_pendant",
+   "title": "Shell Pendant",
+   "artist": "",
+   "source": "https://openaccess-api.clevelandart.org/api/artworks/130311",
+   "licence": "CC0 1.0",
+   "credit": "Cleveland Museum of Art"
+  },
+  {
+   "file": "assets/placeholder/objects/silver_basket.webp",
+   "role": "cutout",
+   "name": "silver_basket",
+   "title": "Basket",
+   "artist": "Myer Myers",
+   "source": "https://www.metmuseum.org/art/collection/search/364",
+   "licence": "CC0 1.0",
+   "credit": "The Metropolitan Museum of Art, Morris K. Jesup Fund, 1954"
+  },
+  {
+   "file": "assets/placeholder/objects/conch_trumpet.webp",
+   "role": "cutout",
+   "name": "conch_trumpet",
+   "title": "Conch Shell Trumpet Vessel",
+   "artist": "",
+   "source": "https://openaccess-api.clevelandart.org/api/artworks/142295",
+   "licence": "CC0 1.0",
+   "credit": "Cleveland Museum of Art"
+  },
+  {
+   "file": "assets/placeholder/objects/nautilus_lamp.webp",
+   "role": "cutout",
+   "name": "nautilus_lamp",
+   "title": "Nautilus Reading Lamp",
+   "artist": "Tiffany Glass & Decorating Company (America, New York, 1892\u20131902)",
+   "source": "https://openaccess-api.clevelandart.org/api/artworks/160037",
+   "licence": "CC0 1.0",
+   "credit": "Cleveland Museum of Art"
+  },
+  {
+   "file": "assets/placeholder/bg_bahamas.jpg",
+   "role": "background",
+   "title": "Eleuthera Island, Bahamas seen from STS-66 (NASA astronaut photograph, cropped and colour-graded: sand ripples)",
+   "source": "https://images.nasa.gov/details/sts066-88-056",
+   "licence": "Public domain (NASA)",
+   "credit": "NASA / JSC"
+  },
+  {
+   "file": "assets/placeholder/bg_sunglint.jpg",
+   "role": "background",
+   "title": "Clouds and Open Ocean near the Bahamas (NASA astronaut photograph, cropped and colour-graded: sunglint and clouds)",
+   "source": "https://images.nasa.gov/details/s04-41-1206",
+   "licence": "Public domain (NASA)",
+   "credit": "NASA / JSC"
+  },
+  {
+   "file": "assets/placeholder/bg_banks.jpg",
+   "role": "background",
+   "title": "Bahamas (NASA astronaut photograph, cropped and colour-graded: the Bahama banks)",
+   "source": "https://images.nasa.gov/details/sts052-153-102",
+   "licence": "Public domain (NASA)",
+   "credit": "NASA / JSC"
+  }
+ ]
+}

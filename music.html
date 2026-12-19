@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aero Music</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="stage" aria-hidden="true"></div>
+
+<main class="page">
+  <section class="lg lg-glass win player" id="player" aria-label="Music player">
+    <header class="win-bar">
+      <span class="tls">
+        <a class="tl red" href="index.html" aria-label="Close: back to the desktop" title="Close: back to the desktop"></a>
+        <button class="tl yellow" id="mini" aria-label="Minimise" title="Shrink"></button>
+        <a class="tl green" href="nowplaying.html" aria-label="Zoom: full-screen Now Playing" title="Full-screen Now Playing"></a>
+      </span>
+      <span class="win-title">Music <i class="srcbadge" id="srcbadge"></i></span>
+    </header>
+    <div class="lg-body">
+      <div class="player-grid">
+        <div class="pl-left">
+          <div class="cover"><canvas id="cover" width="600" height="600"></canvas><img id="coverimg" alt="" hidden></div>
+          <div class="np-meta"><h3 id="ttl">&nbsp;</h3><p id="art">&nbsp;</p></div>
+          <div class="np-time"><span id="t1">0:00</span><div class="scrub live" id="seek" role="slider" aria-label="Position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i></i></div><span id="t2">0:00</span></div>
+          <div class="np-btns">
+            <button class="gel silver sm" id="shuf" aria-label="Shuffle" aria-pressed="false" title="Shuffle"><svg viewBox="0 0 24 24"><path d="M17 3h4v4l-1.6-1.6-4.3 4.3-1.4-1.4 4.3-4.3zM3 6h4.5l9 12H21v2h-5.5l-9-12H3zm0 12h3l2-2.7 1.2 1.6L7.5 20H3zm13.5-5.5 1.4 1.4 1.5-1.5V17h2v-4h-4l1.5 1.5z"/></svg></button>
+            <button class="gel silver" id="prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM20 6v12L9.5 12z"/></svg></button>
+            <button class="gel big" id="play" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+            <button class="gel silver" id="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM4 6v12l10.5-6z"/></svg></button>
+            <button class="gel silver sm" id="rep" aria-label="Repeat: off" title="Repeat"><svg viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2z"/></svg><b class="one">1</b></button>
+          </div>
+          <div class="vol"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9z"/></svg><div class="scrub live" id="vol" role="slider" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" tabindex="0"><i></i></div><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9zm13.5 3a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4zM14 3.2v2.1a7 7 0 010 13.4v2.1a9 9 0 000-17.6z"/></svg></div>
+          <canvas id="viz" width="600" height="112" aria-hidden="true"></canvas>
+        </div>
+        <div class="pl-main">
+          <div class="lib-bar">
+            <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 105 14.3l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg><input id="q" type="search" placeholder="Search songs, artists, albums" autocomplete="off" spellcheck="false" aria-label="Search the library"></label>
+            <div class="seg-g" id="views" role="group" aria-label="View"><button data-v="songs" class="on">Songs</button><button data-v="artists">Artists</button><button data-v="albums">Albums</button></div>
+          </div>
+          <div class="chips" id="chips"></div>
+          <div class="vwrap">
+            <div class="vlist" id="vlist" tabindex="0" role="listbox" aria-label="Songs"></div>
+            <div class="vlist agrid" id="agrid" tabindex="0" hidden aria-label="Albums"></div>
+            <div class="vstatus" id="vstatus"></div>
+          </div>
+          <p class="pl-foot" id="foot"></p>
+        </div>
+        <aside class="pl-side">
+          <div class="seg-g side-tabs" id="sidetabs" role="group" aria-label="Side list"><button data-s="next" class="on">Up Next</button><button data-s="similar">Sounds like this</button></div>
+          <ol class="side-list" id="sidelist"></ol>
+        </aside>
+      </div>
+      <div class="empty">
+        <svg viewBox="0 0 24 24" width="56" height="56" fill="#fff" opacity=".9"><path d="M9 3v11.3A3.5 3.5 0 107 17.5V8l9-2v6.3a3.5 3.5 0 102 3.2V3z"/></svg>
+        <h2>No songs yet</h2>
+        <p>Put your audio files in the <code>music/</code> folder and list them in <code>music/tracks.json</code>:<br><code>[{"title":"…","artist":"…","file":"music/song.mp3","cover":""}]</code><br>Leave <code>cover</code> empty and a collage cover is made for you.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="js/p5.min.js"></script>
+<script src="js/picks.js"></script>
+<script src="js/aero-fish.js"></script>
+<script src="js/aero-scene.js"></script>
+<script src="js/aero-stage.js"></script>
+<script src="js/aero-audio.js"></script>
+<script src="js/aero-collage.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/page-music.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aero Desktop</title>
+<meta name="description" content="A Frutiger Aero / Aqua desktop with Liquid Glass, real cut-out fish, collage art and a music player. Intro to Computation, Week 7: Labyrinth of Objects.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="stage" aria-hidden="true"></div>
+
+<main class="page" id="desk">
+  <section class="lg lg-glass win welcome" id="welcome" style="--w:396px;--h:418px;--r:32px" aria-label="Welcome">
+    <header class="win-bar"><span class="tls"><button class="tl red" id="wclose" aria-label="Close this window"></button><button class="tl yellow" aria-label="Minimise" disabled></button><button class="tl green" aria-label="Zoom" disabled></button></span><span class="win-title">Welcome</span></header>
+    <div class="lg-body">
+      <h1>Welcome to Aero</h1>
+      <p>A desktop under the sea. Everything you can see is made from real pictures: cut-out fish, collage, glass. Pick a door:</p>
+      <ul>
+        <li><a href="aquarium.html"><svg viewBox="0 0 24 24"><path d="M2 12c3-5 8-6 12-3l4-3v12l-4-3c-4 3-9 2-12-3zm13-1.5a1 1 0 100 2 1 1 0 000-2z"/></svg><span>Aquarium<small>feed the fish, make bubbles</small></span></a></li>
+        <li><a href="music.html"><svg viewBox="0 0 24 24"><path d="M9 3v11.3A3.5 3.5 0 107 17.5V8l9-2v6.3a3.5 3.5 0 102 3.2V3z"/></svg><span>Music<small>the player: fish and bubbles dance to the song</small></span></a></li>
+        <li><a href="about.html"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-6h2zm0-8h-2V7h2z"/></svg><span>About This Mac<small>every picture credited</small></span></a></li>
+        <li><a href="trash.html"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7zM9 3h6l1 2h4v2H4V5h4z"/></svg><span>Trash<small>maybe do not</small></span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<script src="js/p5.min.js"></script>
+<script src="js/picks.js"></script>
+<script src="js/aero-fish.js"></script>
+<script src="js/aero-scene.js"></script>
+<script src="js/aero-stage.js"></script>
+<script src="js/aero-audio.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/page-index.js"></script>
+</body>
+</html>

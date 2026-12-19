@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About This Mac</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="stage" aria-hidden="true"></div>
+<main class="page">
+  <section class="lg lg-glass win about" id="about" aria-label="About This Mac">
+    <div class="lg-sheen"></div>
+    <header class="win-bar"><span class="tls"><a class="tl red" href="index.html" aria-label="Close: back to the desktop" title="Back to the desktop"></a><button class="tl yellow" disabled aria-label="Minimise"></button><button class="tl green" disabled aria-label="Zoom"></button></span><span class="win-title">About This Mac</span></header>
+    <div class="lg-body">
+      <div class="about-top">
+        <div class="about-ico"><img id="aimg" alt=""></div>
+        <div>
+          <h1>Aero Desktop</h1>
+          <div class="ver">Version 1.0 &middot; Intro to Computation (CTC-2101), Week 7: Labyrinth of Objects</div>
+        </div>
+      </div>
+      <dl class="spec">
+        <dt>Made with</dt><dd>p5.js 1.9.4, plain HTML, CSS and JavaScript. No other library, no network: every file is in this folder.</dd>
+        <dt>Pictures</dt><dd id="npics">…</dd>
+        <dt>Glass</dt><dd>Edge refraction with SVG filters in Chromium browsers; frosted glass with a light-following rim in Safari and Firefox.</dd>
+        <dt>Pages</dt><dd>Desktop &middot; Music &middot; Now Playing &middot; Aquarium &middot; Trash &middot; About</dd>
+      </dl>
+      <h3>Image credits</h3>
+      <ul class="credits" id="credits" aria-label="Image credits"></ul>
+      <div class="back"><span style="font:500 12px var(--font-sf);opacity:.75">Click a source link to see the original at its museum or archive.</span><a class="aqua-btn" href="index.html">Back to Desktop</a></div>
+    </div>
+  </section>
+</main>
+<script src="js/p5.min.js"></script>
+<script src="js/picks.js"></script>
+<script src="js/aero-fish.js"></script>
+<script src="js/aero-scene.js"></script>
+<script src="js/aero-stage.js"></script>
+<script src="js/aero-audio.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/page-about.js"></script>
+</body>
+</html>

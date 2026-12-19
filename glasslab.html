@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Glass Lab</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/glass.css">
+</head>
+<body>
+<div id="bg"><img id="bgimg" src="assets/placeholder/bg_bahamas.jpg" alt=""></div>
+<div id="sea"></div>
+
+<nav class="menubar" aria-label="Menu bar">
+  <svg class="mb-logo" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="mbg" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#9fe0ff"/><stop offset="1" stop-color="#1a7fe0"/></radialGradient></defs><circle cx="12" cy="12" r="9.5" fill="url(#mbg)" stroke="#0f5aa8" stroke-width=".8"/><ellipse cx="9" cy="8" rx="4" ry="2.2" fill="#fff" opacity=".9" transform="rotate(-25 9 8)"/></svg>
+  <span class="mb-item mb-app">Glass Lab</span>
+  <span class="mb-item mb-opt">File</span><span class="mb-item mb-opt">Edit</span><span class="mb-item mb-opt">View</span>
+  <a class="mb-opt" href="index.html">Desktop</a>
+  <span class="mb-spacer"></span>
+  <span class="mb-item mb-clock" id="clock"></span>
+</nav>
+
+<main id="lab">
+
+  <!-- (a) FROST: blur + saturate + specular rim -->
+  <section class="lg lg-frost" id="pA" style="--w:310px;--h:402px;--r:36px">
+    <div class="lg-tag"><b>A</b>Frost: blur, saturate, specular rim</div>
+    <div class="lg-body">
+      <div class="np">
+        <div class="np-cover"><img class="cv" alt="" src="assets/placeholder/fish/goldfish.webp"></div>
+        <div class="np-meta"><h3>Slow Water</h3><p>Demo &middot; Aero Desktop</p></div>
+        <div class="np-time"><span class="t1">1:12</span><div class="scrub"><i></i></div><span class="t2">-2:48</span></div>
+        <div class="np-btns">
+          <button class="rb" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM20 6v12L9.5 12z"/></svg></button>
+          <button class="rb play" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <button class="rb" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM4 6v12l10.5-6z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- (b) LENS: SVG displacement refraction at the edge, chromatic fringe, light-following highlight -->
+  <section class="lg lg-lens" id="pB" style="--w:310px;--h:402px;--r:36px">
+    <div class="lg-tag"><b>B</b>Lens: edge refraction (Chromium)</div>
+    <div class="lg-body">
+      <div class="np">
+        <div class="np-cover"><img class="cv" alt="" src="assets/placeholder/fish/goldfish.webp"></div>
+        <div class="np-meta"><h3>Slow Water</h3><p>Demo &middot; Aero Desktop</p></div>
+        <div class="np-time"><span class="t1">1:12</span><div class="scrub"><i></i></div><span class="t2">-2:48</span></div>
+        <div class="np-btns">
+          <button class="rb" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM20 6v12L9.5 12z"/></svg></button>
+          <button class="rb play" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <button class="rb" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM4 6v12l10.5-6z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- (c) AQUA GEL: 2003 jelly buttons, pinstripes, traffic lights -->
+  <section class="aqua-window" id="pC" style="--w:310px;--h:402px">
+    <div class="aqua-title"><span class="tls"><button class="tl red" aria-label="Close"></button><button class="tl yellow" aria-label="Minimise"></button><button class="tl green" aria-label="Zoom"></button></span><span>C &nbsp;Aqua gel</span></div>
+    <div class="aqua-body">
+      <div class="np">
+        <div class="np-cover"><img class="cv" alt="" src="assets/placeholder/fish/goldfish.webp"></div>
+        <div class="np-meta"><h3>Slow Water</h3><p>Demo &middot; Aero Desktop</p></div>
+        <div class="np-time"><span class="t1">1:12</span><div class="aqua-bar"><i></i></div><span class="t2">-2:48</span></div>
+        <div class="np-btns">
+          <button class="gel silver" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM20 6v12L9.5 12z"/></svg></button>
+          <button class="gel big" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <button class="gel silver" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM4 6v12l10.5-6z"/></svg></button>
+        </div>
+        <div style="display:flex;gap:10px;justify-content:center"><button class="aqua-btn grey">Shuffle</button><button class="aqua-btn">Repeat</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- (d) COMBINED: the player window: frost + lens + aqua tint + traffic lights + gel buttons -->
+  <section class="lg lg-combo" id="pD" style="--w:350px;--h:430px;--r:38px"><div class="lg-sheen"></div>
+    <div class="lg-tag"><b>D</b>Before: frosted card</div>
+    <div class="lg-body" style="padding-top:16px">
+      <div class="tls" style="display:flex;gap:7px;margin:0 0 12px -4px"><button class="tl red" aria-label="Close"></button><button class="tl yellow" aria-label="Minimise"></button><button class="tl green" aria-label="Zoom"></button></div>
+      <div class="np" style="gap:12px">
+        <div class="np-cover"><img class="cv" alt="" src="assets/placeholder/fish/goldfish.webp"></div>
+        <div class="np-meta"><h3>Slow Water</h3><p>Demo &middot; Aero Desktop</p></div>
+        <div class="np-time"><span class="t1">1:12</span><div class="scrub"><i></i></div><span class="t2">-2:48</span></div>
+        <div class="np-btns">
+          <button class="gel silver" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM20 6v12L9.5 12z"/></svg></button>
+          <button class="gel big" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <button class="gel silver" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM4 6v12l10.5-6z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- D AFTER: the same player, but the body is a slab of clear liquid glass like the orbs and the pill -->
+  <section class="lg lg-glass" id="pD2" style="--w:350px;--h:430px;--r:38px">
+    <div class="lg-tag"><b>D</b>Exact: the pill's lens, scaled</div>
+    <div class="lg-body" style="padding-top:16px">
+      <div class="tls" style="display:flex;gap:7px;margin:0 0 12px -4px"><button class="tl red" aria-label="Close"></button><button class="tl yellow" aria-label="Minimise"></button><button class="tl green" aria-label="Zoom"></button></div>
+      <div class="np" style="gap:12px">
+        <div class="np-cover"><img class="cv" alt="" src="assets/placeholder/fish/goldfish.webp"></div>
+        <div class="np-meta"><h3>Slow Water</h3><p>Demo &middot; Aero Desktop</p></div>
+        <div class="np-time"><span class="t1">1:12</span><div class="scrub"><i></i></div><span class="t2">-2:48</span></div>
+        <div class="np-btns">
+          <button class="gel silver" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM20 6v12L9.5 12z"/></svg></button>
+          <button class="gel big" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <button class="gel silver" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM4 6v12l10.5-6z"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- extra lenses: a pill and two circles, to see the refraction on different shapes -->
+  <section class="lg lg-lens" id="pill" style="--w:470px;--h:84px;--r:42px">
+    <div class="lg-tag"><b>B</b>Pill lens</div>
+    <div class="lg-body" style="padding:0 30px;flex-direction:row;align-items:center;gap:16px;font:600 17px/1 var(--font-sf);text-shadow:0 1px 3px rgba(0,30,80,.4)">
+      <span>Aquarium</span><span style="opacity:.6">&middot;</span><span>Music</span><span style="opacity:.6">&middot;</span><span>Trash</span><span style="margin-left:auto;opacity:.85">Drag me over the fish</span>
+    </div>
+  </section>
+  <section class="lg lg-lens" id="orb" style="--w:176px;--h:176px;--r:88px"><div class="lg-tag"><b>B</b>Orb</div><div class="lg-body"></div></section>
+  <section class="lg lg-lens" id="orb2" style="--w:112px;--h:112px;--r:56px"><div class="lg-body"></div></section>
+
+  <!-- inspector: tune the lens live -->
+  <section class="aqua-window" id="insp" style="--w:318px;--h:292px">
+    <div class="aqua-title"><span class="tls"><button class="tl red" aria-label="Close"></button><button class="tl yellow" aria-label="Minimise"></button><button class="tl green" aria-label="Zoom"></button></span><span>Lens Inspector</span></div>
+    <div class="aqua-body" style="padding-top:10px">
+      <div class="insp-row"><label for="r1">Refraction</label><input class="aqua" id="r1" type="range" min="0" max="160" value="84"><output>84</output></div>
+      <div class="insp-row"><label for="r2">Bezel</label><input class="aqua" id="r2" type="range" min="8" max="70" value="38"><output>38</output></div>
+      <div class="insp-row"><label for="r3">Curve</label><input class="aqua" id="r3" type="range" min="1" max="5" step=".1" value="2.5"><output>2.5</output></div>
+      <div class="insp-row"><label for="r4">Blur</label><input class="aqua" id="r4" type="range" min="0" max="12" step=".5" value="1.2"><output>1.2</output></div>
+      <div class="insp-row"><label for="r5">Colour fringe</label><input class="aqua" id="r5" type="range" min="0" max="0.4" step=".01" value="0.08"><output>0.08</output></div>
+      <div class="seg" role="group" aria-label="Show"><button id="vCmp" class="on">D compare</button><button id="vAll">All treatments</button></div>
+      <div class="seg" role="group" aria-label="Backdrop"><button data-bg="assets/placeholder/bg_bahamas.jpg" class="on">Sand ripples</button><button data-bg="assets/placeholder/bg_sunglint.jpg" data-bright="1">Sunglint sky</button><button data-bg="assets/placeholder/bg_banks.jpg">Deep banks</button></div>
+      <div id="support" style="font:11px/1.3 var(--font);color:#345;text-shadow:0 1px 0 #fff;margin-top:6px"></div>
+    </div>
+  </section>
+</main>
+
+<div class="lab-note">Glass Lab &middot; background is a temporary real photograph (NASA astronaut photo, public domain) with placeholder fish. Drag any panel. The light is fixed (upper left).</div>
+
+<script src="js/p5.min.js"></script>
+<script src="js/picks.js"></script>
+<script src="js/aero-fish.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/lab.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trash</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="stage" aria-hidden="true"></div>
+<!-- THE DEAD END: nothing on this page leads anywhere. (The viewer uses the browser's Back button.) -->
+<main class="page">
+  <div class="alert" id="alert" role="alertdialog" aria-labelledby="atitle" aria-describedby="adesc">
+    <div class="row">
+      <div class="ico" id="ico"><img id="trashimg" alt="" src="">
+        <svg class="badge" viewBox="0 0 34 34" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe56a"/><stop offset="1" stop-color="#f2a900"/></linearGradient></defs><path d="M17 3 32 30H2z" fill="url(#cg)" stroke="#8a5a00" stroke-width="1.5" stroke-linejoin="round"/><path d="M15.5 12h3l-.6 9h-1.8zM17 22.6a1.7 1.7 0 110 3.4 1.7 1.7 0 010-3.4z" fill="#4a2f00"/></svg>
+      </div>
+      <div>
+        <h2 id="atitle">The application &ldquo;Trash&rdquo; unexpectedly quit.</h2>
+        <p id="adesc">If you continue to experience problems, try restarting the computer. Click Reopen to open the application again, or Ignore to leave it closed.</p>
+      </div>
+    </div>
+    <pre class="log" id="log" tabindex="0">Process:        Trash [1042]
+Path:           /Applications/Trash.app/Contents/MacOS/Trash
+Identifier:     com.aero.trash
+Version:        1.0
+
+Exception Type:  EXC_BAD_ACCESS (SIGSEGV)
+Exception Codes: KERN_INVALID_ADDRESS at 0x0000000000000000
+
+Thread 0 Crashed:
+0   com.aero.trash   0x00001f3a  emptyTrash() + 112
+1   com.aero.trash   0x00001e02  -[Basket openLid:] + 48
+2   com.aero.trash   0x00001b9c  main + 12
+
+Application Specific Information:
+Tried to empty a basket that is made of silver.
+The basket is not in this archive any more.
+
+(This page is a dead end. Use the browser's Back button.)</pre>
+    <div class="btns"><button class="aqua-btn grey" id="ignore">Ignore</button><button class="aqua-btn grey" id="report">Report&hellip;</button><button class="aqua-btn default" id="reopen">Reopen</button></div>
+  </div>
+</main>
+<script src="js/p5.min.js"></script>
+<script src="js/picks.js"></script>
+<script src="js/aero-fish.js"></script>
+<script src="js/aero-scene.js"></script>
+<script src="js/aero-stage.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/page-trash.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aero Now Playing</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/glass.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="stage" aria-hidden="true"></div>
+<canvas id="ring" aria-hidden="true"></canvas>
+<main class="page">
+  <div class="now-top">
+    <div class="lg lg-glass"><div class="lg-body"><a class="tl red" href="music.html" aria-label="Close: back to the player" title="Back to the player"></a><a class="close-txt" href="music.html">Player</a></div></div>
+    <div class="lg lg-glass"><div class="lg-body"><a class="close-txt" href="index.html">Desktop</a></div></div>
+  </div>
+  <div class="now"><div class="disc"><div class="cover" id="coverwrap"><canvas id="cover" width="800" height="800"></canvas><img id="coverimg" alt="" hidden></div><div class="hole"></div></div></div>
+  <div class="now-hud">
+    <h1 id="ttl">&nbsp;</h1><p id="art">&nbsp;</p>
+    <div class="lg lg-glass now-ctl"><div class="lg-body">
+      <button class="gel silver" id="prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zM20 6v12L9.5 12z"/></svg></button>
+      <button class="gel big" id="play" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+      <button class="gel silver" id="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM4 6v12l10.5-6z"/></svg></button>
+      <span id="t1" style="font:600 12px var(--font-sf);min-width:34px">0:00</span><div class="scrub live" id="seek" role="slider" aria-label="Position" tabindex="0" style="width:min(34vw,300px)"><i></i></div><span id="t2" style="font:600 12px var(--font-sf);min-width:38px">0:00</span>
+    </div></div>
+  </div>
+</main>
+<script src="js/p5.min.js"></script>
+<script src="js/picks.js"></script>
+<script src="js/aero-fish.js"></script>
+<script src="js/aero-scene.js"></script>
+<script src="js/aero-stage.js"></script>
+<script src="js/aero-audio.js"></script>
+<script src="js/aero-collage.js"></script>
+<script src="js/glass.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/page-now.js"></script>
+</body>
+</html>
